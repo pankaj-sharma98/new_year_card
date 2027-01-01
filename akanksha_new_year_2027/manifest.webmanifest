@@ -1,0 +1,17 @@
+{
+  "name": "For Akanksha — A New Year Love Letter",
+  "short_name": "For Akanksha",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#09070b",
+  "theme_color": "#09070b",
+  "description": "A little New Year universe, made with love for Akanksha.",
+  "icons": [
+    {
+      "src": "heart-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
